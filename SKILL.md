@@ -7,7 +7,7 @@ description: Hard-won checklist for Godot 4 phone games (iOS/Android), built on 
 
 "Runs in the editor" is not "works on a phone". A desktop mouse hides every touch bug, and the editor hides export problems. The full guides are in `references/`; read the relevant one before acting, and reuse `templates/` rather than re-deriving them.
 
-Works the same on macOS, Windows and Linux, except iOS export, which needs a Mac with Xcode. Before running Godot from a terminal, find the Godot binary for the current OS (`references/testing.md` §0); the commands here write it as `godot`.
+Works the same on macOS, Windows and Linux, except iOS export, which needs a Mac with Xcode, or GitHub Actions (the `rubydai-ios-testflight-skill` skill). Before running Godot from a terminal, find the Godot binary for the current OS (`references/testing.md` §0); the commands here write it as `godot`.
 
 | Situation | Read |
 |---|---|

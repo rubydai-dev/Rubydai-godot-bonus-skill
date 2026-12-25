@@ -2,7 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) skill for Godot 4 games that ship to phones. It collects the "works in the editor, breaks on the device" lessons, and Claude applies them automatically whenever it works in a Godot project, without being asked.
 
-Works on macOS, Windows and Linux. iOS export needs a Mac, because Xcode only runs there.
+Works on macOS, Windows and Linux. iOS export needs a Mac, because Xcode only runs there, or GitHub Actions with the [iOS TestFlight skill](https://github.com/rubydai-dev/rubydai-ios-testflight-skill).
 
 The skill installs as `rubydai-godot-bonus-skill`.
 

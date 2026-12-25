@@ -2,7 +2,7 @@
 
 Measured on Godot 4.7.2, Xcode 27, macOS on Apple Silicon. Run commands from the project folder.
 
-**iOS builds need a Mac.** Signing and building go through Xcode, which only runs on macOS. On Windows or Linux, develop and test on the desktop and on Android (`android-export.md`), and do the iOS export on a Mac (your own, a borrowed one, a cloud Mac, or a macOS CI runner) with the same project.
+**iOS builds need a Mac.** Signing and building go through Xcode, which only runs on macOS. On Windows or Linux, develop and test on the desktop and on Android (`android-export.md`), and do the iOS export on a Mac (your own, a borrowed one, a cloud Mac, or a macOS CI runner) with the same project. To go straight to TestFlight from GitHub Actions, use the `rubydai-ios-testflight-skill` skill.
 
 ---
 
